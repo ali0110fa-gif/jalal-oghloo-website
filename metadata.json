@@ -1,0 +1,6 @@
+{
+  "name": "کارخانه قند جلال اوغلو | جلال اوغلو قند آذربایجان",
+  "description": "وب‌سایت رسمی کارخانه قند جلال اوغلو در ارومیه؛ تولید و پخش عمده و خرده انواع قند شکسته پختی، کله‌قند و قند کلوخه پخت در خلاء.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

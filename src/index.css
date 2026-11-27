@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Lalezar", "Vazirmatn", system-ui, sans-serif;
+  --color-brand-orange: #EA580C;
+  --color-brand-orange-dark: #C2410C;
+  --color-brand-blue: #1D4ED8;
+  --color-brand-blue-deep: #1E3A8A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.jalal-wordmark-outlined {
+  font-family: var(--font-display);
+  color: #1D4ED8;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3.5px #FFFFFF;
+  text-shadow: 0 1px 0 rgba(15, 23, 42, 0.14);
+}
+
+.jalal-wordmark-outlined-lg {
+  font-family: var(--font-display);
+  color: #1D4ED8;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 5px #FFFFFF;
+  text-shadow: 0 2px 0 rgba(15, 23, 42, 0.14);
+}
+
+.packaging-stripes {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #EA580C 0px,
+    #EA580C 4px,
+    transparent 4px,
+    transparent 10px
+  );
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-sheet {
+    position: static !important;
+    box-shadow: none !important;
+    border: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
