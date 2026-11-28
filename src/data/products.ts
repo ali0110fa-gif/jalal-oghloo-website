@@ -133,20 +133,22 @@ export const IRAN_PROVINCES = [
   'خراسان جنوبی',
 ];
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const MEDIA_ASSETS = {
   realBagPhoto: '/assets/aistudio/image_e0ae515b.png',
   singleCubeSachet: '/assets/aistudio/image_a28283d1.png',
   exportBoxesLineup: '/assets/aistudio/image_2e03b459.png',
   pack700gPhoto: '/assets/aistudio/image_6003291e.png',
   fullProductLineup: '/assets/aistudio/image_a1620f09.png',
-  heroSamovarTea: '/src/assets/images/hero_samovar_tea_sugar_pure_1795125225504.jpg',
-  heroTeaSugar: '/src/assets/images/hero_persian_tea_sugar_1795122350698.jpg',
-  brokenSugarBowl: '/src/assets/images/product_broken_sugar_bowl_1795122889393.jpg',
-  householdTeaTray: '/src/assets/images/product_household_tea_tray_1795122889524.jpg',
-  sugarCones: '/src/assets/images/product_sugar_cones_1795122350303.jpg',
-  lumpSugarVacuum: '/src/assets/images/product_lump_sugar_vacuum_1795122350445.jpg',
-  sugarCubesScoop: '/src/assets/images/product_sugar_cubes_pack_1795122350279.jpg',
-  factoryInterior: '/src/assets/images/factory_modern_sugar_refinery_1795122889734.jpg',
+  heroSamovarTea: `${BASE_URL}src/assets/images/hero_samovar_tea_sugar_pure_1795125225504.jpg`,
+  heroTeaSugar: `${BASE_URL}src/assets/images/hero_persian_tea_sugar_1795122350698.jpg`,
+  brokenSugarBowl: `${BASE_URL}src/assets/images/product_broken_sugar_bowl_1795122889393.jpg`,
+  householdTeaTray: `${BASE_URL}src/assets/images/product_household_tea_tray_1795122889524.jpg`,
+  sugarCones: `${BASE_URL}src/assets/images/product_sugar_cones_1795122350303.jpg`,
+  lumpSugarVacuum: `${BASE_URL}src/assets/images/product_lump_sugar_vacuum_1795122350445.jpg`,
+  sugarCubesScoop: `${BASE_URL}src/assets/images/product_sugar_cubes_pack_1795122350279.jpg`,
+  factoryInterior: `${BASE_URL}src/assets/images/factory_modern_sugar_refinery_1795122889734.jpg`,
 } as const;
 
 export const MEDIA_LIBRARY_OPTIONS: { label: string; path: string }[] = [
